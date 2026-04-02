@@ -1,0 +1,106 @@
+[2026-04-02 19:03:07] claw-code status
+========================================
+# Python Porting Workspace Summary
+
+Port root: `/Users/sunny/.openclaw/workspace/claw-code-main/src`
+Total Python files: **66**
+
+Top-level Python modules:
+- `projectOnboardingState.py` (1 files) — Python port support module
+- `query_engine.py` (1 files) — port orchestration summary layer
+- `task.py` (1 files) — task-level planning structures
+- `ink.py` (1 files) — Python port support module
+- `cost_tracker.py` (1 files) — Python port support module
+- `tasks.py` (1 files) — Python port support module
+- `models.py` (1 files) — shared dataclasses
+- `query.py` (1 files) — Python port support module
+- `transcript.py` (1 files) — Python port support module
+- `bootstrap_graph.py` (1 files) — Python port support module
+- `execution_registry.py` (1 files) — Python port support module
+- `tools.py` (1 files) — tool backlog metadata
+- `remote_runtime.py` (1 files) — Python port support module
+- `__init__.py` (1 files) — package export surface
+- `system_init.py` (1 files) — Python port support module
+- `interactiveHelpers.py` (1 files) — Python port support module
+- `costHook.py` (1 files) — Python port support module
+- `port_manifest.py` (1 files) — workspace manifest generation
+- `runtime.py` (1 files) — Python port support module
+- `deferred_init.py` (1 files) — Python port support module
+- `dialogLaunchers.py` (1 files) — Python port support module
+- `QueryEngine.py` (1 files) — Python port support module
+- `setup.py` (1 files) — Python port support module
+- `context.py` (1 files) — Python port support module
+- `command_graph.py` (1 files) — Python port support module
+- `direct_modes.py` (1 files) — Python port support module
+- `permissions.py` (1 files) — Python port support module
+- `prefetch.py` (1 files) — Python port support module
+- `tool_pool.py` (1 files) — Python port support module
+- `parity_audit.py` (1 files) — Python port support module
+- `session_store.py` (1 files) — Python port support module
+- `main.py` (1 files) — CLI entrypoint
+- `commands.py` (1 files) — command backlog metadata
+- `Tool.py` (1 files) — Python port support module
+- `replLauncher.py` (1 files) — Python port support module
+- `history.py` (1 files) — Python port support module
+- `assistant` (1 files) — Python port support module
+- `vim` (1 files) — Python port support module
+- `upstreamproxy` (1 files) — Python port support module
+- `migrations` (1 files) — Python port support module
+- `coordinator` (1 files) — Python port support module
+- `types` (1 files) — Python port support module
+- `native_ts` (1 files) — Python port support module
+- `bootstrap` (1 files) — Python port support module
+- `keybindings` (1 files) — Python port support module
+- `plugins` (1 files) — Python port support module
+- `bridge` (1 files) — Python port support module
+- `constants` (1 files) — Python port support module
+- `memdir` (1 files) — Python port support module
+- `server` (1 files) — Python port support module
+- `buddy` (1 files) — Python port support module
+- `utils` (1 files) — Python port support module
+- `cli` (1 files) — Python port support module
+- `state` (1 files) — Python port support module
+- `schemas` (1 files) — Python port support module
+- `screens` (1 files) — Python port support module
+- `components` (1 files) — Python port support module
+- `voice` (1 files) — Python port support module
+- `hooks` (1 files) — Python port support module
+- `entrypoints` (1 files) — Python port support module
+- `outputStyles` (1 files) — Python port support module
+- `reference_data` (1 files) — Python port support module
+- `skills` (1 files) — Python port support module
+- `moreright` (1 files) — Python port support module
+- `services` (1 files) — Python port support module
+- `remote` (1 files) — Python port support module
+
+Command surface: 207 mirrored entries
+- add-dir [mirrored] — Command module mirrored from archived TypeScript path commands/add-dir/add-dir.tsx (from commands/add-dir/add-dir.tsx)
+- add-dir [mirrored] — Command module mirrored from archived TypeScript path commands/add-dir/index.ts (from commands/add-dir/index.ts)
+- validation [mirrored] — Command module mirrored from archived TypeScript path commands/add-dir/validation.ts (from commands/add-dir/validation.ts)
+- advisor [mirrored] — Command module mirrored from archived TypeScript path commands/advisor.ts (from commands/advisor.ts)
+- agents [mirrored] — Command module mirrored from archived TypeScript path commands/agents/agents.tsx (from commands/agents/agents.tsx)
+- agents [mirrored] — Command module mirrored from archived TypeScript path commands/agents/index.ts (from commands/agents/index.ts)
+- ant-trace [mirrored] — Command module mirrored from archived TypeScript path commands/ant-trace/index.js (from commands/ant-trace/index.js)
+- autofix-pr [mirrored] — Command module mirrored from archived TypeScript path commands/autofix-pr/index.js (from commands/autofix-pr/index.js)
+- backfill-sessions [mirrored] — Command module mirrored from archived TypeScript path commands/backfill-sessions/index.js (from commands/backfill-sessions/index.js)
+- branch [mirrored] — Command module mirrored from archived TypeScript path commands/branch/branch.ts (from commands/branch/branch.ts)
+
+Tool surface: 184 mirrored entries
+- AgentTool [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/AgentTool.tsx (from tools/AgentTool/AgentTool.tsx)
+- UI [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/UI.tsx (from tools/AgentTool/UI.tsx)
+- agentColorManager [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/agentColorManager.ts (from tools/AgentTool/agentColorManager.ts)
+- agentDisplay [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/agentDisplay.ts (from tools/AgentTool/agentDisplay.ts)
+- agentMemory [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/agentMemory.ts (from tools/AgentTool/agentMemory.ts)
+- agentMemorySnapshot [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/agentMemorySnapshot.ts (from tools/AgentTool/agentMemorySnapshot.ts)
+- agentToolUtils [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/agentToolUtils.ts (from tools/AgentTool/agentToolUtils.ts)
+- clawCodeGuideAgent [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/built-in/clawCodeGuideAgent.ts (from tools/AgentTool/built-in/clawCodeGuideAgent.ts)
+- exploreAgent [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/built-in/exploreAgent.ts (from tools/AgentTool/built-in/exploreAgent.ts)
+- generalPurposeAgent [mirrored] — Tool module mirrored from archived TypeScript path tools/AgentTool/built-in/generalPurposeAgent.ts (from tools/AgentTool/built-in/generalPurposeAgent.ts)
+
+Session id: 7b885c383dbb4359b2878339415bc9e7
+Conversation turns stored: 0
+Permission denials tracked: 0
+Usage totals: in=0 out=0
+Max turns: 8
+Max budget tokens: 2000
+Transcript flushed: False
